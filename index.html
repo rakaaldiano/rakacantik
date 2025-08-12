@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="form-container">
+    
+        <!-- Judul -->
+    <h1>Form Input Master & Stock Data Barang</h1>
+
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+
+    <!-- Kode Produk -->
+    <label for="kode-produk">Kode Produk</label>
+    <input type="text" id="kode-produk"> 
+
+    <br>
+    <br>
+    <br>
+    <br>
+
+    <!-- Nama Produk -->
+    <label for="nama-produk">Nama Produk</label>
+    <input type="text" id="nama-produk">
+
+    <br>
+    <br>
+    <br>
+    <br>
+    
+    <!-- Harga Produk -->
+    <label for="harga-produk">Harga Produk</label>
+    <input type="number" id="harga-produk">
+
+    <br>
+    <br>
+    <br>
+    <br>
+
+    <!-- Satuan -->
+    <label for="satuan-produk">Satuan</label>
+    <select name="" id="satuan-produk">
+        <option value="">Gelas</option>
+        <option value="">Kotak</option>
+        <option value="">Pcs</option>
+    </select>
+
+    <br>
+    <br>
+    <br>
+    <br>
+
+    <!-- Kategori -->
+     <label for="kategori-produk">Kategori</label>
+     <select name="" id="kategori-produk">
+         <option value="">Makanan</option>
+         <option value="">Minuman</option>
+         <option value="">Snack</option>
+     </select>
+
+     <br>
+     <br>
+     <br>
+     <br>
+
+     <!-- URL Gambar -->
+     <label for="url-gambar">URL Gambar</label>
+     <input type="text" id="url-gambar">
+
+     <br>
+     <br>
+     <br>
+     <br>
+
+     <!-- Stok Awal -->
+     <label for="stok-awal">Stok Awal </label>
+     <input type="number" id="stok-awal">
+
+     <br>
+     <br>
+     <br>
+     <br>
+     <br>
+     <br>
+
+     <!-- Simpan -->
+      <button id="tombol-simpan">Simpan</button>
+    </div>
+
+    <br>
+    <br>
+
+    <!-- Tabel Produk -->
+    <table>
+        <tr>
+            <th>No</th>
+            <th>Kode Produk</th>
+            <th>Nama Produk</th>
+            <th>Harga Produk</th>
+            <th>Satuan</th>
+            <th>Kategori</th>
+            <th>URL Gambar</th>
+            <th>Stok Awal</th>
+            <th>Aksi</th>
+        </tr>        
+        <tr>
+            <td>1</td>
+            <td>MD-01</td>
+            <td>Indomie</td>
+            <td>35.000 Rp</td>
+            <td>Kotak</td>
+            <td>Makanan</td>
+            <td><img src="" alt="Indomie"></td>
+            <td>100</td>
+            <td>Edit | Delete</td>
+        </tr>
+        </table>
+        
+        <script>
+            //Ngambil elemen button
+            var tombolSimpan = document.getElementById("tombol-simpan");
+            
+            //Membuat proses simpan
+            function handleSubmit() {
+            var kodeProduk = document.getElementById('kode-produk').value;
+            var namaProduk = document.getElementById('nama-produk').value;
+            var hargaProduk = document.getElementById('harga-produk').value;
+            var satuanProduk = document.getElementById('satuan-produk').value;
+            var kategoriProduk = document.getElementById('kategori-produk').value;
+            var urlGambar = document.getElementById('url-gambar').value;
+            var stokAwal = document.getElementById('stok-awal').value;
+
+            console.log('Kode Produk:', kodeProduk);
+            console.log('Nama Produk:', namaProduk);
+            console.log('Harga Produk:', hargaProduk);
+            console.log('Satuan Produk:', satuanProduk);
+            console.log('Kategori Produk:', kategoriProduk);
+            console.log('URL Gambar:', urlGambar);
+            console.log('Stok Awal:', stokAwal);
+            }   
+            
+            //Manggil saat diklik
+            tombolSimpan.addEventListener("click", handleSubmit);    
+            </script>
+            
+</body>
+</html>
